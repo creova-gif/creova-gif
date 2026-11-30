@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="230" viewBox="0 0 700 230">
+  <rect width="700" height="230" rx="10" fill="#0d0d11"/>
+  <rect x="0.75" y="0.75" width="698.5" height="228.5" rx="9.5" fill="none" stroke="#2e2e38"/>
+  <circle cx="20" cy="17" r="5" fill="#ff5f57"/><circle cx="38" cy="17" r="5" fill="#febc2e"/><circle cx="56" cy="17" r="5" fill="#28c840"/>
+  <text x="350" y="21" text-anchor="middle" font-family="Menlo,monospace" font-size="11" fill="#6a6a76">justin@creova: ~</text>
+  <g font-family="Menlo,monospace" font-size="12.5">
+    <text x="22" y="56" fill="#d4af37">$ <tspan fill="#e8e8ec">whoami</tspan></text>
+    <text x="34" y="76" fill="#8a8a96">&gt; Justin Mafie · Ontario, Canada · founder of CREOVA</text>
+    <text x="22" y="102" fill="#d4af37">$ <tspan fill="#e8e8ec">ls ~/work --tracks</tspan></text>
+    <text x="34" y="122" fill="#8a8a96">&gt; agents/ systems/ tooling/ africa/ studio/</text>
+    <text x="22" y="148" fill="#d4af37">$ <tspan fill="#e8e8ec">cat principles.txt</tspan></text>
+    <text x="34" y="168" fill="#8a8a96">&gt; evidence over claims · secure by construction · boring cores</text>
+    <text x="22" y="194" fill="#d4af37">$ <tspan fill="#e8e8ec">status --honest</tspan></text>
+    <text x="34" y="214" fill="#8a8a96">&gt; every repo labelled implemented / simulated / proposed</text>
+    <rect x="22" y="222" width="7" height="14" fill="#d4af37"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>
