@@ -1,0 +1,30 @@
+name: readme-sync
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # daily, 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerate terminal.svg dynamic lines
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/readme_sync.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- assets/terminal.svg; then
+            echo "no changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/terminal.svg
+          git commit -m "chore(readme): auto-sync terminal card [skip ci]"
+          git push
