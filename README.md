@@ -17,6 +17,8 @@ I build software where probabilistic models have to live inside verifiable state
 least-privilege boundaries, evaluation gates and tamper-evident audit trails.
 </em></p>
 
+<p align="center"><img src="assets/pill-toolbox.svg" alt="Toolbox"/></p>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,rust,go,vite,react,nextjs,postgres&theme=dark" alt="Python, TypeScript, Rust, Go, Vite, React, Next.js, Postgres"/><br/>
   <img src="https://skillicons.dev/icons?i=sqlite,supabase,gcp,cloudflare,terraform,docker,linux,githubactions&theme=dark" alt="SQLite, Supabase, GCP, Cloudflare, Terraform, Docker, Linux, GitHub Actions"/>
