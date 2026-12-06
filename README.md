@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="CREOVA — Technical Founder · Software & AI Systems Architect" width="100%"/>
-</p>
 
 <p align="center">
   <a href="https://www.creova.one"><img src="https://img.shields.io/badge/CREOVA.ONE-d4af37?style=for-the-badge&labelColor=0d0d11&logoColor=d4af37" alt="creova.one"/></a>
