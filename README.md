@@ -1,8 +1,4 @@
 <p align="center">
-  <"CREOVA — Technical Founder · Software & AI Systems Architect"/>
-</p>
-
-<p align="center">
   <img src="assets/terminal.svg" alt="justin@creova ~ whoami" width="78%"/>
 </p>
 
