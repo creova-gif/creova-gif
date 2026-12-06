@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="CREOVA — Technical Founder · Software & AI Systems Architect" width="100%"/>
+  <"CREOVA — Technical Founder · Software & AI Systems Architect"/>
 </p>
 
 <p align="center">
