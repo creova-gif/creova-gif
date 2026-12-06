@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="assets/banner.svg" alt="CREOVA — Technical Founder · Software & AI Systems Architect" width="100%"/>
+</p>
 
 <p align="center">
   <img src="assets/terminal.svg" alt="justin@creova ~ whoami" width="78%"/>
