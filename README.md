@@ -14,10 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-GOVERNED%20AI-0d0d11?style=flat-square&labelColor=d4af37" alt="Focus: governed AI"/>
-  <img src="https://img.shields.io/badge/STACK-Python%20%C2%B7%20Rust%20%C2%B7%20Go-0d0d11?style=flat-square&labelColor=d4af37" alt="Stack: Python, Rust, Go"/>
-  <img src="https://img.shields.io/badge/BASED-Ontario%2C%20Canada-0d0d11?style=flat-square&labelColor=d4af37" alt="Based in Ontario, Canada"/>
-  <img src="https://img.shields.io/badge/STATUS-BUILDING%20IN%20PUBLIC-0d0d11?style=flat-square&labelColor=d4af37" alt="Status: building in public"/>
+  <img src="assets/spec-bar.svg" alt="Focus: Governed AI. Stack: Python, Rust, Go. Based in Ontario, Canada. Status: Building in public." width="92%"/>
 </p>
 
 <p align="center"><img src="assets/pill-selected-systems.svg?v=2" alt="Section: selected systems"/></p>
@@ -114,8 +111,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/justin-mafie-b573aa180/"><img src="https://img.shields.io/badge/LinkedIn-justin--mafie-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn — Justin Mafie"/></a>
-  <a href="https://x.com/justin_mafie"><img src="https://img.shields.io/badge/X-justin__mafie-0d0d11?style=flat-square&logo=x&logoColor=d4af37" alt="X — @justin_mafie"/></a>
-  <a href="mailto:justinmafie@hotmail.com"><img src="https://img.shields.io/badge/Email-justinmafie%40hotmail.com-0d0d11?style=flat-square&logo=gmail&logoColor=d4af37" alt="Email — justinmafie@hotmail.com"/></a>
+  <a href="https://x.com/justin_mafie"><img src="https://img.shields.io/badge/X-justin__mafie-2e2e38?style=flat-square&logo=x&logoColor=d4af37" alt="X — @justin_mafie"/></a>
+  <a href="mailto:justinmafie@hotmail.com"><img src="https://img.shields.io/badge/Email-justinmafie%40hotmail.com-2e2e38?style=flat-square&logo=gmail&logoColor=d4af37" alt="Email — justinmafie@hotmail.com"/></a>
   <a href="https://creova-gif.github.io/keelway/"><img src="https://img.shields.io/badge/Docs-keelway-d4af37?style=flat-square&logo=readthedocs&logoColor=0d0d11" alt="Keelway documentation"/></a>
 </p>
 

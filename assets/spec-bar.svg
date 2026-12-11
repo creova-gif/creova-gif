@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="64" viewBox="0 0 800 64">
+  <rect width="800" height="64" rx="10" fill="#0d0d11"/>
+  <rect x="0.75" y="0.75" width="798.5" height="62.5" rx="9.25" fill="none" stroke="#2e2e38"/>
+  <g font-family="Menlo,monospace">
+    <text x="100" y="27" text-anchor="middle" font-size="9" letter-spacing="2.5" fill="#d4af37">FOCUS</text>
+    <text x="100" y="46" text-anchor="middle" font-size="12.5" fill="#e8e8ec">Governed AI</text>
+    <text x="300" y="27" text-anchor="middle" font-size="9" letter-spacing="2.5" fill="#d4af37">STACK</text>
+    <text x="300" y="46" text-anchor="middle" font-size="12.5" fill="#e8e8ec">Python · Rust · Go</text>
+    <text x="500" y="27" text-anchor="middle" font-size="9" letter-spacing="2.5" fill="#d4af37">BASED</text>
+    <text x="500" y="46" text-anchor="middle" font-size="12.5" fill="#e8e8ec">Ontario, Canada</text>
+    <text x="700" y="27" text-anchor="middle" font-size="9" letter-spacing="2.5" fill="#d4af37">STATUS</text>
+    <text x="700" y="46" text-anchor="middle" font-size="12.5" fill="#e8e8ec">Building in public</text>
+  </g>
+  <line x1="200" y1="14" x2="200" y2="50" stroke="#2e2e38"/>
+  <line x1="400" y1="14" x2="400" y2="50" stroke="#2e2e38"/>
+  <line x1="600" y1="14" x2="600" y2="50" stroke="#2e2e38"/>
+</svg>
