@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="318" height="26" viewBox="0 0 318 26">
+  <g font-family="Menlo,monospace" font-size="11" letter-spacing="0.6" text-anchor="middle">
+    <rect width="110" height="26" rx="13" fill="#d4af37"/>
+    <text x="55" y="17" fill="#0d0d11">implemented</text>
+    <rect x="122" width="95" height="26" rx="13" fill="#8a8a96"/>
+    <text x="169.5" y="17" fill="#0d0d11">simulated</text>
+    <rect x="229" width="88" height="26" rx="13" fill="#0d0d11" stroke="#8a8a96" stroke-dasharray="3 2.5"/>
+    <text x="273" y="17" fill="#8a8a96">proposed</text>
+  </g>
+</svg>

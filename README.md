@@ -90,9 +90,7 @@
 | `04` | **Honest status** | Every repository is labelled — no demo-ware dressed up as shipped software. |
 
 <p align="center">
-  <img src="https://img.shields.io/badge/implemented-d4af37?style=flat-square&label=status&labelColor=0d0d11" alt="Status: implemented"/>
-  <img src="https://img.shields.io/badge/simulated-8a8a96?style=flat-square&label=status&labelColor=0d0d11" alt="Status: simulated"/>
-  <img src="https://img.shields.io/badge/proposed-3a3a44?style=flat-square&label=status&labelColor=0d0d11" alt="Status: proposed"/><br/>
+  <img src="assets/status-legend.svg" alt="Repository status labels: implemented (solid gold), simulated (solid gray), proposed (dashed outline)"/><br/>
   <sub>the three labels every repository carries</sub>
 </p>
 
@@ -103,11 +101,17 @@
   <img src="https://skillicons.dev/icons?i=react,nextjs,postgresql,supabase,cloudflare,docker,terraform,githubactions,linux&theme=dark" alt="React, Next.js, PostgreSQL, Supabase, Cloudflare, Docker, Terraform, GitHub Actions, Linux"/>
 </p>
 
+<p align="center"><img src="assets/pill-shipping-log.svg" alt="Section: shipping log"/></p>
+
+<p align="center"><sub><em>Last three public shipments, pulled live.</em></sub></p>
+
+<p align="center">
+  <img src="assets/shipping-log.svg" alt="Recent public shipments with dates, refreshed daily from GitHub" width="92%"/>
+</p>
+
 <p align="center"><img src="assets/pill-signal.svg?v=2" alt="Section: signal"/></p>
 
-**Now** — shipping [keelway](https://github.com/creova-gif/keelway)'s approval-gated agent runtime and [attestline](https://github.com/creova-gif/attestline)'s spec-to-code verification: deterministic gates for probabilistic systems.
-
-**Also in the workshop** — [vektordist](https://github.com/creova-gif/vektordist) (distributed Rust vector search) · [chronos-sched](https://github.com/creova-gif/chronos-sched) (deterministic workflow scheduler) · [computeharbor](https://github.com/creova-gif/computeharbor) (spot-GPU fine-tuning) · [servicecore](https://github.com/creova-gif/servicecore) (AODA/WCAG audits) · [daktari-agent](https://github.com/creova-gif/daktari-agent) (clinical triage) · [swahili-llm](https://github.com/creova-gif/swahili-llm) (low-resource NLP) · [spatialgrid](https://github.com/creova-gif/spatialgrid) (geospatial MCP) · [datapi](https://github.com/creova-gif/datapi) (data → FastAPI) · [selfheal-api](https://github.com/creova-gif/selfheal-api) (self-healing APIs).
+**In the workshop** — [vektordist](https://github.com/creova-gif/vektordist) (distributed Rust vector search) · [chronos-sched](https://github.com/creova-gif/chronos-sched) (deterministic workflow scheduler) · [computeharbor](https://github.com/creova-gif/computeharbor) (spot-GPU fine-tuning) · [servicecore](https://github.com/creova-gif/servicecore) (AODA/WCAG audits) · [daktari-agent](https://github.com/creova-gif/daktari-agent) (clinical triage) · [swahili-llm](https://github.com/creova-gif/swahili-llm) (low-resource NLP) · [spatialgrid](https://github.com/creova-gif/spatialgrid) (geospatial MCP) · [datapi](https://github.com/creova-gif/datapi) (data → FastAPI) · [selfheal-api](https://github.com/creova-gif/selfheal-api) (self-healing APIs).
 
 <p align="center">
   <a href="https://www.linkedin.com/in/justin-mafie-b573aa180/"><img src="https://img.shields.io/badge/LinkedIn-justin--mafie-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn — Justin Mafie"/></a>
@@ -118,4 +122,4 @@
 
 <p align="center"><img src="assets/eof.svg" alt="Shell prompt: exit" height="20"/></p>
 
-<p align="center"><sub>The terminal card above is hand-written SVG, refreshed daily from live GitHub data by <a href="scripts/readme_sync.py">readme_sync.py</a> — no vanity counters, no third-party stat cards.</sub></p>
+<p align="center"><sub>The cards above are hand-written SVG, refreshed daily from live GitHub data by <a href="scripts/readme_sync.py">readme_sync.py</a> — no vanity counters, no third-party stat cards.</sub></p>

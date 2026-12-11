@@ -13,18 +13,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Regenerate terminal.svg dynamic lines
+      - name: Regenerate README card assets
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/readme_sync.py
       - name: Commit if changed
         run: |
-          if git diff --quiet -- assets/terminal.svg; then
+          if git diff --quiet -- assets/; then
             echo "no changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/terminal.svg
-          git commit -m "chore(readme): auto-sync terminal card [skip ci]"
+          git add assets/
+          git commit -m "chore(readme): auto-sync readme cards [skip ci]"
           git push
