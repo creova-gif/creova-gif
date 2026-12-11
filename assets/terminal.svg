@@ -14,7 +14,7 @@
     <text x="22" y="205" fill="#d4af37">$ <tspan fill="#e8e8ec">status --honest</tspan></text>
     <text x="34" y="224" fill="#8a8a96">&gt; every repo labelled implemented / simulated / proposed</text>
     <text x="22" y="249" fill="#d4af37">$ <tspan fill="#e8e8ec">./contact</tspan></text>
-    <text x="34" y="268" fill="#8a8a96">&gt; github.com/creova-gif · creativeinnovationspace@gmail.com <tspan fill="#d4af37">▍<animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1.2s" repeatCount="indefinite"/></tspan></text>
+    <text x="34" y="268" fill="#8a8a96">&gt; github.com/creova-gif · justinmafie@hotmail.com <tspan fill="#d4af37">▍<animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1.2s" repeatCount="indefinite"/></tspan></text>
     <text id="sync-line" x="34" y="293" font-size="12.5" fill="#5a5a66">&gt; synced 2026-12-11 · 20 public repos · python, typescript, rust, go lead the stack</text>
   </g>
 </svg>
