@@ -7,7 +7,7 @@
     <text x="22" y="54" fill="#d4af37">$ <tspan fill="#e8e8ec">whoami</tspan></text>
     <text x="34" y="73" fill="#8a8a96">&gt; CREOVA · Ontario, Canada · software &amp; AI systems</text>
     <text x="22" y="98" fill="#d4af37">$ <tspan fill="#e8e8ec">ls ~/work</tspan></text>
-    <text id="work-list" x="34" y="117" font-size="11" fill="#8a8a96">&gt; attestline/ keelway/ selfheal-api/ computeharbor/ servicecore/ <tspan fill="#5a5a66"># +15 public, private client systems</tspan></text>
+    <text id="work-list" x="34" y="117" font-size="12.5" fill="#8a8a96">&gt; keelway/ .github/ creova/ servicecore/ attestline/ <tspan fill="#5a5a66"># +17 public, private client systems</tspan></text>
     <text x="22" y="142" fill="#d4af37">$ <tspan fill="#e8e8ec">cat principles.txt</tspan></text>
     <text x="34" y="161" fill="#8a8a96">&gt; evidence over claims · secure by construction · boring cores</text>
     <text x="34" y="180" fill="#8a8a96">&gt; deterministic gates · auditable AI</text>
@@ -15,6 +15,6 @@
     <text x="34" y="224" fill="#8a8a96">&gt; every repo labelled implemented / simulated / proposed</text>
     <text x="22" y="249" fill="#d4af37">$ <tspan fill="#e8e8ec">./contact</tspan></text>
     <text x="34" y="268" fill="#8a8a96">&gt; github.com/creova-gif · justinmafie@hotmail.com <tspan fill="#d4af37">▍<animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1.2s" repeatCount="indefinite"/></tspan></text>
-    <text id="sync-line" x="34" y="293" font-size="12.5" fill="#5a5a66">&gt; synced 2026-12-11 · 20 public repos · python, typescript, rust, go lead the stack</text>
+    <text id="sync-line" x="34" y="293" font-size="12.5" fill="#5a5a66">&gt; synced 2026-12-11 · 22 public repos · python, typescript, rust, go lead the stack</text>
   </g>
 </svg>

@@ -4,8 +4,8 @@
   <text x="360" y="20" text-anchor="middle" font-family="Menlo,monospace" font-size="10" letter-spacing="2" fill="#6a6a76">RECENT SHIPMENTS</text>
   <line x1="16" y1="30" x2="704" y2="30" stroke="#2e2e38"/>
   <g font-family="Menlo,monospace" font-size="12">
-    <text id="ship-1" x="34" y="52"><tspan fill="#d4af37">2026-12-11</tspan><tspan fill="#e8e8ec" x="118">attestline</tspan><tspan fill="#8a8a96" x="300">Every claim cited to a file and a line</tspan></text>
-    <text id="ship-2" x="34" y="72"><tspan fill="#d4af37">2026-12-11</tspan><tspan fill="#e8e8ec" x="118">keelway</tspan><tspan fill="#8a8a96" x="300">Deterministic runtime for governed AI agents</tspan></text>
-    <text id="ship-3" x="34" y="92"><tspan fill="#d4af37">2026-12-11</tspan><tspan fill="#e8e8ec" x="118">selfheal-api</tspan><tspan fill="#8a8a96" x="300">Self-Maintaining APIs &amp; Autonomous Schema-Drift Engine</tspan></text>
+    <text id="ship-1" x="34" y="52"><tspan fill="#d4af37">2026-12-11</tspan><tspan fill="#e8e8ec" x="118">keelway</tspan><tspan fill="#8a8a96" x="300">Deterministic runtime for governed AI agents</tspan></text>
+    <text id="ship-2" x="34" y="72"><tspan fill="#d4af37">2026-12-11</tspan><tspan fill="#e8e8ec" x="118">.github</tspan><tspan fill="#8a8a96" x="300">Community health files &amp; default FUNDING for creova-g…</tspan></text>
+    <text id="ship-3" x="34" y="92"><tspan fill="#d4af37">2026-12-11</tspan><tspan fill="#e8e8ec" x="118">creova</tspan><tspan fill="#8a8a96" x="300">CREOVA - Ontario BIPOC creative agency: photography…</tspan></text>
   </g>
 </svg>
