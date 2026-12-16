@@ -4,8 +4,8 @@
   <text x="360" y="20" text-anchor="middle" font-family="Menlo,monospace" font-size="10" letter-spacing="2" fill="#6a6a76">RECENT SHIPMENTS</text>
   <line x1="16" y1="30" x2="704" y2="30" stroke="#2e2e38"/>
   <g font-family="Menlo,monospace" font-size="12">
-    <text id="ship-1" x="34" y="52"><tspan fill="#d4af37">2026-12-15</tspan><tspan fill="#e8e8ec" x="118">metricgate</tspan><tspan fill="#8a8a96" x="300"></tspan></text>
-    <text id="ship-2" x="34" y="72"><tspan fill="#d4af37">2026-12-15</tspan><tspan fill="#e8e8ec" x="118">redteam-ai</tspan><tspan fill="#8a8a96" x="300">Planted-canary breach detection, verifiable audit cha…</tspan></text>
-    <text id="ship-3" x="34" y="92"><tspan fill="#d4af37">2026-12-14</tspan><tspan fill="#e8e8ec" x="118">vektordist</tspan><tspan fill="#8a8a96" x="300">Distributed, self-balancing Rust HNSW vector search e…</tspan></text>
+    <text id="ship-1" x="34" y="52"><tspan fill="#d4af37">2026-12-15</tspan><tspan fill="#e8e8ec" x="118">redteam-ai</tspan><tspan fill="#8a8a96" x="300">Planted-canary breach detection, verifiable audit cha…</tspan></text>
+    <text id="ship-2" x="34" y="72"><tspan fill="#d4af37">2026-12-15</tspan><tspan fill="#e8e8ec" x="118">schemabridge</tspan><tspan fill="#8a8a96" x="300">Exit codes your CI trusts</tspan></text>
+    <text id="ship-3" x="34" y="92"><tspan fill="#d4af37">2026-12-15</tspan><tspan fill="#e8e8ec" x="118">metricgate</tspan><tspan fill="#8a8a96" x="300"></tspan></text>
   </g>
 </svg>
