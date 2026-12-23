@@ -4,8 +4,8 @@
   <text x="360" y="20" text-anchor="middle" font-family="Menlo,monospace" font-size="10" letter-spacing="2" fill="#6a6a76">RECENT SHIPMENTS</text>
   <line x1="16" y1="30" x2="704" y2="30" stroke="#2e2e38"/>
   <g font-family="Menlo,monospace" font-size="12">
-    <text id="ship-1" x="34" y="52"><tspan fill="#d4af37">2026-12-22</tspan><tspan fill="#e8e8ec" x="118">rillstone-labs</tspan><tspan fill="#8a8a96" x="300">KILIMO: AI native agricullture app and ERP</tspan></text>
-    <text id="ship-2" x="34" y="72"><tspan fill="#d4af37">2026-12-22</tspan><tspan fill="#e8e8ec" x="118">littleminds</tspan><tspan fill="#8a8a96" x="300">Creative coding &amp; spatial learning studio for kids ag…</tspan></text>
-    <text id="ship-3" x="34" y="92"><tspan fill="#d4af37">2026-12-22</tspan><tspan fill="#e8e8ec" x="118">smallcloud</tspan><tspan fill="#8a8a96" x="300">Single-node PaaS with Linux cgroups v2, Litestream SQ…</tspan></text>
+    <text id="ship-1" x="34" y="52"><tspan fill="#d4af37">2026-12-23</tspan><tspan fill="#e8e8ec" x="118">keelway</tspan><tspan fill="#8a8a96" x="300">Keelway-verify turns every agent run into a signed, v…</tspan></text>
+    <text id="ship-2" x="34" y="72"><tspan fill="#d4af37">2026-12-23</tspan><tspan fill="#e8e8ec" x="118">spatialgrid</tspan><tspan fill="#8a8a96" x="300">H3 cells, R-tree indexing, OR-Tools routing behind de…</tspan></text>
+    <text id="ship-3" x="34" y="92"><tspan fill="#d4af37">2026-12-23</tspan><tspan fill="#e8e8ec" x="118">creova</tspan><tspan fill="#8a8a96" x="300">Bilingual EN/FR prerendered platform, Cloudflare Work…</tspan></text>
   </g>
 </svg>
