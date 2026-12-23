@@ -52,10 +52,10 @@ Or gate a pull request:
 | [`redteam-ai`](https://github.com/creova-gif/redteam-ai) | adversarial | planted canaries test whether agents breach — verifiably |
 | [`veritas-id`](https://github.com/creova-gif/veritas-id) | provenance | C2PA content identity and deepfake detection |
 | [`edgegate`](https://github.com/creova-gif/edgegate) | rust | a zero-secret L7 boundary for agent tools and sandboxes |
-| [`flashstore`](https://github.com/creova-gif/flashstore) | rust | crash-safe embedded LSM storage engine |
+| [`vektordist`](https://github.com/creova-gif/vektordist) | rust | distributed HNSW vector search — Raft consensus, quorum WAL failover |
 | [`chronos-sched`](https://github.com/creova-gif/chronos-sched) | go | deterministic distributed scheduler with a flight recorder |
 | [`daktari-agent`](https://github.com/creova-gif/daktari-agent) | field | WHO IMCI triage rules delivered over 2G USSD/SMS |
-| [`swahili-code`](https://github.com/creova-gif/swahili-code) | language | a Kiswahili-first programming language and toolchain |
+| [`swahili-llm`](https://github.com/creova-gif/swahili-llm) | language | LughaLLM — Swahili-Bench eval harness, QLoRA pipeline, dialect gateway |
 | [`littleminds`](https://github.com/creova-gif/littleminds) | studio | creative coding and spatial learning, ages 5–19 |
 
 ## how to read this atlas
