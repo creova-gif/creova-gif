@@ -6,13 +6,13 @@
   <img src="assets/atlas/plate-01-wedge.png" alt="Keelway — every agent run leaves one signed, verifiable bundle" width="100%"/>
 </p>
 
-## the wedge — [`keelway-verify`](https://github.com/creova-gif/keelway/tree/feat/keelway-verify/pkgs/keelway-evidence)
+## the wedge — [`keelway-verify`](https://github.com/creova-gif/keelway/tree/main/pkgs/keelway-evidence)
 
 Every agent run leaves one file: a signed bundle proving each tool call, each policy decision, what was approved — and what passed.
 
 ```bash
 # install from the branch (PyPI publish pending)
-pip install "git+https://github.com/creova-gif/keelway.git@feat/keelway-verify#subdirectory=pkgs/keelway-evidence"
+pip install "git+https://github.com/creova-gif/keelway.git@main#subdirectory=pkgs/keelway-evidence"
 
 keelway-verify keygen -o org.pem
 keelway-verify record --from claude session.jsonl --key org.pem -o run.kev.json
@@ -22,10 +22,10 @@ keelway-verify check run.kev.json --key org.pem.pub
 Or gate a pull request:
 
 ```yaml
-- uses: creova-gif/keelway@feat/keelway-verify
+- uses: creova-gif/keelway@main
 ```
 
-**Status:** v0.1.0 · 55 tests green · the evidence gate [runs on its own PR](https://github.com/creova-gif/keelway/pull/459/checks) · Apache-2.0
+**Status:** v0.1.0 · 71 tests green · the evidence gate [runs on its own PR](https://github.com/creova-gif/keelway/pull/459/checks) · Apache-2.0
 
 ## one thesis, two instruments
 
@@ -35,7 +35,7 @@ Or gate a pull request:
 
 | instrument | proves | status |
 |:---|:---|:---|
-| [`keelway-verify`](https://github.com/creova-gif/keelway/tree/feat/keelway-verify/pkgs/keelway-evidence) | what the agent ran — signed evidence of every tool call | `v0.1.0` · gate live on own PRs |
+| [`keelway-verify`](https://github.com/creova-gif/keelway/tree/main/pkgs/keelway-evidence) | what the agent ran — signed evidence of every tool call | `v0.1.0` · gate live on own PRs |
 | [`attestline`](https://github.com/creova-gif/attestline) | what the spec claims — every assertion resolves to `file:line` or is flagged fabricated | `v0.7.0` · CLI + MCP + GitHub Action |
 
 ## field surveys, not a product line
