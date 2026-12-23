@@ -38,25 +38,30 @@ Or gate a pull request:
 | [`keelway-verify`](https://github.com/creova-gif/keelway/tree/main/pkgs/keelway-evidence) | what the agent ran — signed evidence of every tool call | `v0.1.0` · gate live on own PRs |
 | [`attestline`](https://github.com/creova-gif/attestline) | what the spec claims — every assertion resolves to `file:line` or is flagged fabricated | `v0.7.0` · CLI + MCP + GitHub Action |
 
-## field surveys, not a product line
+## open tools & field surveys, not a product line
 
 <p align="center">
   <img src="assets/atlas/plate-03-surveys.png" alt="Field surveys — each repo a dated observation in one question: how do you prove software did what it claims?" width="100%"/>
 </p>
 
-65 repositories on record. A sample of the survey log:
+65 repositories on record. The open tools are released and installable — the field surveys are dated observations:
 
-| survey | domain | observation |
+| open tool | domain | latest |
+|:---|:---|:---|
+| [`datapi`](https://github.com/creova-gif/datapi) | python | raw datasets → FastAPI + OpenAPI + tests · `v0.2.0` · `brew install creova-gif/tap/datapi` |
+| [`edgegate`](https://github.com/creova-gif/edgegate) | rust | zero-secret L7 boundary for agent tools and sandboxes · `v1.1.1` |
+| [`vektordist`](https://github.com/creova-gif/vektordist) | rust | distributed HNSW vector search — Raft consensus, quorum WAL failover · `v0.4.0` |
+| [`chronos-sched`](https://github.com/creova-gif/chronos-sched) | go | deterministic distributed scheduler with a flight recorder · `v0.2.0` |
+| [`redteam-ai`](https://github.com/creova-gif/redteam-ai) | adversarial | planted-canary breach detection — verifiable audit chains, CI gate · `v0.2.0` |
+| [`smallcloud`](https://github.com/creova-gif/smallcloud) | paas | single-node PaaS — cgroups v2, Litestream WAL, hard spend caps · `v0.3.0` |
+
+| field survey | domain | observation |
 |:---|:---|:---|
 | [`schemabridge`](https://github.com/creova-gif/schemabridge) | CI gate | schema diffs classified SAFE / WARNING / BREAKING before merge |
-| [`redteam-ai`](https://github.com/creova-gif/redteam-ai) | adversarial | planted canaries test whether agents breach — verifiably |
 | [`veritas-id`](https://github.com/creova-gif/veritas-id) | provenance | C2PA content identity and deepfake detection |
-| [`edgegate`](https://github.com/creova-gif/edgegate) | rust | a zero-secret L7 boundary for agent tools and sandboxes |
-| [`vektordist`](https://github.com/creova-gif/vektordist) | rust | distributed HNSW vector search — Raft consensus, quorum WAL failover |
-| [`chronos-sched`](https://github.com/creova-gif/chronos-sched) | go | deterministic distributed scheduler with a flight recorder |
 | [`daktari-agent`](https://github.com/creova-gif/daktari-agent) | field | WHO IMCI triage rules delivered over 2G USSD/SMS |
 | [`swahili-llm`](https://github.com/creova-gif/swahili-llm) | language | LughaLLM — Swahili-Bench eval harness, QLoRA pipeline, dialect gateway |
-| [`littleminds`](https://github.com/creova-gif/littleminds) | studio | creative coding and spatial learning, ages 5–19 |
+| [`codalot`](https://github.com/creova-gif/codalot) | studio | LittleMinds — creative coding and spatial learning, ages 5–19 |
 
 ## how to read this atlas
 
@@ -67,6 +72,7 @@ Or gate a pull request:
 | mark | means |
 |:---|:---|
 | `INSTRUMENT` | a shipping wedge — maintained, gated on its own pull requests |
+| `OPEN TOOL` | released open-source software — installable today; not a company |
 | `SURVEY` | a field observation — dated and labeled; exploratory, not a claim to market |
 | `VERIFIED` | reproducible — the command and its output are on the tin |
 | `PLANNED` | a scaffold — spec in progress; no claim made |
