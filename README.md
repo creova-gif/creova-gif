@@ -44,7 +44,7 @@ Or gate a pull request:
   <img src="assets/atlas/plate-03-surveys.png" alt="Field surveys — each repo a dated observation in one question: how do you prove software did what it claims?" width="100%"/>
 </p>
 
-65 repositories on record. The open tools are released and installable — the field surveys are dated observations:
+77 repositories on record. The open tools are released and installable — the field surveys are dated observations:
 
 | open tool | domain | latest |
 |:---|:---|:---|
@@ -52,7 +52,7 @@ Or gate a pull request:
 | [`edgegate`](https://github.com/creova-gif/edgegate) | rust | zero-secret L7 boundary for agent tools and sandboxes · `v1.1.1` |
 | [`vektordist`](https://github.com/creova-gif/vektordist) | rust | distributed HNSW vector search — Raft consensus, quorum WAL failover · `v0.4.0` |
 | [`chronos-sched`](https://github.com/creova-gif/chronos-sched) | go | deterministic distributed scheduler with a flight recorder · `v0.2.0` |
-| [`redteam-ai`](https://github.com/creova-gif/redteam-ai) | adversarial | planted-canary breach detection — verifiable audit chains, CI gate · `v0.2.0` |
+| [`redteam-ai`](https://github.com/creova-gif/redteam-ai) | adversarial | planted-canary breach detection — verifiable audit chains, CI gate · `v0.3.0` |
 | [`smallcloud`](https://github.com/creova-gif/smallcloud) | paas | single-node PaaS — cgroups v2, Litestream WAL, hard spend caps · `v0.3.0` |
 
 | field survey | domain | observation |
