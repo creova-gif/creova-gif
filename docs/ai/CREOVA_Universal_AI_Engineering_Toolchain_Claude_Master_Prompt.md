@@ -935,7 +935,7 @@ Load:
 - threat modeling
 - testing
 
-Task: fundraising research
+Task: market & competitive research
 Load:
 - research
 - evidence
